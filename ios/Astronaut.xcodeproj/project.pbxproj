@@ -12,6 +12,12 @@
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		BEBF3929DC722D8D2DD54974 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		7D22E3405B084B408120FC4B /* Orbitron-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2123443069AA4D49BDF65041 /* Orbitron-VariableFont_wght.ttf */; };
+		D764C6012A1D49BCA2B66015 /* Rajdhani-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 70775F6C2E0D44B5B009B56F /* Rajdhani-Bold.ttf */; };
+		304DC2E63EAF4A91BA44BE2E /* Rajdhani-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6359C1F5EB494034B49EED72 /* Rajdhani-Light.ttf */; };
+		DC6E30FFA6414049832AC1D0 /* Rajdhani-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7507930B0A5A480CB2311924 /* Rajdhani-Medium.ttf */; };
+		43DD227625DA4DD393250575 /* Rajdhani-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 830D2F66A4134EA2BA98D82A /* Rajdhani-Regular.ttf */; };
+		C700913913754DFF8F00A41B /* Rajdhani-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4769AD3DA0D4DE68BB49CCB /* Rajdhani-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -25,6 +31,12 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Astronaut/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Astronaut/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		2123443069AA4D49BDF65041 /* Orbitron-VariableFont_wght.ttf */ = {isa = PBXFileReference; name = "Orbitron-VariableFont_wght.ttf"; path = "../assets/fonts/Orbitron-VariableFont_wght.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		70775F6C2E0D44B5B009B56F /* Rajdhani-Bold.ttf */ = {isa = PBXFileReference; name = "Rajdhani-Bold.ttf"; path = "../assets/fonts/Rajdhani-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6359C1F5EB494034B49EED72 /* Rajdhani-Light.ttf */ = {isa = PBXFileReference; name = "Rajdhani-Light.ttf"; path = "../assets/fonts/Rajdhani-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7507930B0A5A480CB2311924 /* Rajdhani-Medium.ttf */ = {isa = PBXFileReference; name = "Rajdhani-Medium.ttf"; path = "../assets/fonts/Rajdhani-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		830D2F66A4134EA2BA98D82A /* Rajdhani-Regular.ttf */ = {isa = PBXFileReference; name = "Rajdhani-Regular.ttf"; path = "../assets/fonts/Rajdhani-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E4769AD3DA0D4DE68BB49CCB /* Rajdhani-SemiBold.ttf */ = {isa = PBXFileReference; name = "Rajdhani-SemiBold.ttf"; path = "../assets/fonts/Rajdhani-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +87,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				A5EAA6FA060F4AA1909F3E90 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -97,6 +110,20 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		A5EAA6FA060F4AA1909F3E90 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				2123443069AA4D49BDF65041 /* Orbitron-VariableFont_wght.ttf */,
+				70775F6C2E0D44B5B009B56F /* Rajdhani-Bold.ttf */,
+				6359C1F5EB494034B49EED72 /* Rajdhani-Light.ttf */,
+				7507930B0A5A480CB2311924 /* Rajdhani-Medium.ttf */,
+				830D2F66A4134EA2BA98D82A /* Rajdhani-Regular.ttf */,
+				E4769AD3DA0D4DE68BB49CCB /* Rajdhani-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -161,6 +188,12 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				BEBF3929DC722D8D2DD54974 /* PrivacyInfo.xcprivacy in Resources */,
+				7D22E3405B084B408120FC4B /* Orbitron-VariableFont_wght.ttf in Resources */,
+				D764C6012A1D49BCA2B66015 /* Rajdhani-Bold.ttf in Resources */,
+				304DC2E63EAF4A91BA44BE2E /* Rajdhani-Light.ttf in Resources */,
+				DC6E30FFA6414049832AC1D0 /* Rajdhani-Medium.ttf in Resources */,
+				43DD227625DA4DD393250575 /* Rajdhani-Regular.ttf in Resources */,
+				C700913913754DFF8F00A41B /* Rajdhani-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
